@@ -1,38 +1,72 @@
 {
 	"name": "mongodb-ephemeral-server",
-	"version": "1.1.0",
-	"description": "This is a library which instantiates an inmemory instance",
-	"main": "dist/index.js",
-	"types": "dist/index.d.ts",
-	"scripts": {
-		"lint": "biome check --write",
-		"test": "vitest run",
-		"start": "ts-node ./index.ts",
-		"build": "tsc"
-	},
+	"version": "2.0.0",
+	"description": "A throwaway MongoDB server for tests: starts a real mongod on a free port with a temporary data folder, and cleans up after.",
 	"keywords": [
-		"test",
 		"mongodb",
+		"mongod",
+		"test",
+		"testing",
 		"ephemeral",
-		"unit-test",
-		"server",
-		"ephemeralForTest",
-		"mongodb-for-test"
+		"integration-test",
+		"vitest",
+		"jest"
 	],
-	"author": "adarrsh_paul",
-	"license": "MIT",
-	"devDependencies": {
-		"@biomejs/biome": "~1.9.4",
-		"@types/node": "^22.13.14",
-		"ts-node": "^10.9.2",
-		"tslint": "^5.12.1",
-		"typescript": "^5.8.2",
-		"@vitest/coverage-v8": "^3.0.9",
-		"vitest": "^3.0.9"
-	},
+	"homepage": "https://github.com/roshan-raj/mongodb-ephemeral-server#readme",
+	"bugs": "https://github.com/roshan-raj/mongodb-ephemeral-server/issues",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/adarrshpaul/mongodb-ephemeral-server"
+		"url": "git+https://github.com/roshan-raj/mongodb-ephemeral-server.git"
 	},
-	"dependencies": {}
+	"license": "MIT",
+	"author": "Adarrsh Paul",
+	"contributors": [
+		"Roshan Raj (https://github.com/roshan-raj)"
+	],
+	"type": "module",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.mts",
+				"default": "./dist/index.mjs"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		},
+		"./package.json": "./package.json"
+	},
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.cts",
+	"files": [
+		"dist"
+	],
+	"sideEffects": false,
+	"engines": {
+		"node": ">=22"
+	},
+	"packageManager": "pnpm@10.28.0",
+	"scripts": {
+		"build": "tsdown",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"check": "pnpm lint && pnpm typecheck && pnpm build && pnpm test",
+		"prepublishOnly": "pnpm check"
+	},
+	"devDependencies": {
+		"@arethetypeswrong/core": "^0.18.5",
+		"@biomejs/biome": "^2.6.11",
+		"@types/node": "^22.20.8",
+		"@vitest/coverage-v8": "^5.1.2",
+		"mongodb": "^7.10.1",
+		"publint": "^0.3.25",
+		"tsdown": "^0.23.10",
+		"typescript": "~6.0.3",
+		"vitest": "^5.1.2"
+	}
 }
