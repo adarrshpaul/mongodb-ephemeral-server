@@ -12,11 +12,11 @@
 		"vitest",
 		"jest"
 	],
-	"homepage": "https://github.com/roshan-raj/mongodb-ephemeral-server#readme",
-	"bugs": "https://github.com/roshan-raj/mongodb-ephemeral-server/issues",
+	"homepage": "https://github.com/adarrshpaul/mongodb-ephemeral-server#readme",
+	"bugs": "https://github.com/adarrshpaul/mongodb-ephemeral-server/issues",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/roshan-raj/mongodb-ephemeral-server.git"
+		"url": "git+https://github.com/adarrshpaul/mongodb-ephemeral-server.git"
 	},
 	"license": "MIT",
 	"author": "Adarrsh Paul",

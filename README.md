@@ -1,7 +1,7 @@
 # mongodb-ephemeral-server
 
-[![CI](https://github.com/roshan-raj/mongodb-ephemeral-server/actions/workflows/ci.yml/badge.svg)](https://github.com/roshan-raj/mongodb-ephemeral-server/actions/workflows/ci.yml)
-[![MIT License](https://img.shields.io/github/license/roshan-raj/mongodb-ephemeral-server)](LICENSE)
+[![CI](https://github.com/adarrshpaul/mongodb-ephemeral-server/actions/workflows/ci.yml/badge.svg)](https://github.com/adarrshpaul/mongodb-ephemeral-server/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/github/license/adarrshpaul/mongodb-ephemeral-server)](LICENSE)
 
 A throwaway MongoDB server for your tests.
 
