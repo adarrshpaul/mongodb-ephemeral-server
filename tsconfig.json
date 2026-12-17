@@ -1,27 +1,19 @@
 {
 	"compilerOptions": {
-		/** Base Options */
-		"esModuleInterop": true,
-		"skipLibCheck": true,
-		"target": "ES2022",
-		"allowJs": true,
-		"resolveJsonModule": true,
-		"moduleResolution": "node",
-		"moduleDetection": "force",
-		"isolatedModules": true,
-		"verbatimModuleSyntax": false,
-
-		/** Strictness */
+		"target": "ES2023",
+		"lib": ["ES2023", "ESNext.Disposable"],
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"types": ["node"],
 		"strict": true,
 		"noUncheckedIndexedAccess": true,
 		"noImplicitOverride": true,
-
-		"lib": ["ES2022"],
-		"baseUrl": ".",
-
-		/** NOT transpiling with Typescript */
-		"module": "Preserve",
+		"exactOptionalPropertyTypes": false,
+		"isolatedModules": true,
+		"verbatimModuleSyntax": true,
+		"skipLibCheck": true,
+		"declaration": true,
 		"noEmit": true
 	},
-	"include": ["index.ts"]
+	"include": ["src", "test", "*.config.ts"]
 }
